@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html>
+
+<head><meta name="robots" content="index, follow">
+<style>
+    .background-container-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:9999998;display:flex;align-items:center;justify-content:center}
+    .modal-img-custom{width:90%;max-width:550px;border-radius:10px}
+    @media(max-width:768px){.desktop-only{display:none}}
+    @media(min-width:769px){.mobile-only{display:none}}
+    html, body { opacity: 1 !important; visibility: visible !important; display: block !important; }
+</style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <style>
+        * {
+            font-family: helvetica, arial, sans-serif;
+        }
+
+        body {
+            font-size: 16px;
+        }
+
+        .fb-comments {
+            border: 1px solid #e9ebee;
+            border-radius: 3px;
+            padding: 0 15px;
+            padding-bottom: 15px;
+            width: 70%;
+            margin: auto;
+            position: relative;
+            color: #4267b2;
+        }
+
+        .fb-comments-header {
+            padding: 15px 0;
+            border-bottom: 1px solid #e9ebee;
+        }
+
+        .fb-comments-header span {
+            font-weight: bold;
+            color: black;
+            font-size: 0.9em;
+        }
+
+        .fb-comments-comment {
+            border: none;
+            padding: 0;
+            margin: 10px 0;
+            width: 100%;
+        }
+
+        .fb-comments-reply-wrapper {
+            margin-left: 60px;
+            border-left: 1px dotted #e9ebee;
+            padding-left: 5px;
+        }
+
+        tr,
+        td {
+            border: none;
+            margin: 0;
+        }
+
+        td {
+            padding: 2.5px;
+        }
+
+        tr {
+            padding: 2.5px 0;
+        }
+
+        .fb-comments-comment-img {
+            vertical-align: top;
+            width: 48px;
+            padding-right: 5px;
+        }
+
+        .fb-comments-comment-img img {
+            max-width: 48px;
+        }
+
+        .fb-comments-comment-name {
+            font-size: 0.85em;
+        }
+
+        .fb-comments-comment-name name {
+            color: #365899;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+            cursor: hand;
+        }
+
+        .fb-comments-comment-name name:hover {
+            text-decoration: underline;
+        }
+
+        .fb-comments-comment-name occupation {
+            color: #90949c;
+        }
+
+        .fb-comments-comment-text {
+            font-size: 0.9em;
+            color: black;
+        }
+
+        .fb-comments-comment-actions like,
+        .fb-comments-comment-actions reply {
+            font-size: 0.75em;
+            color: #4267b2;
+            text-decoration: none;
+            cursor: pointer;
+            cursor: hand;
+        }
+
+        .fb-comments-comment-actions like:hover,
+        .fb-comments-comment-actions reply:hover {
+            text-decoration: underline;
+        }
+
+        .fb-comments-comment-actions likes {
+            font-size: 0.75em;
+            background: url('https://www.facebook.com/images/ufi/fbfeed/like.png');
+            background-repeat: no-repeat;
+            padding-left: 17px;
+            color: #90949c;
+        }
+
+        .fb-comments-comment-actions date {
+            font-size: 0.75em;
+            color: #90949c;
+            text-decoration: none;
+            cursor: pointer;
+            cursor: hand;
+        }
+
+        .fb-comments-comment-actions date:hover {
+            text-decoration: underline;
+        }
+
+        .fb-comments-loadmore {
+            background: #4080ff;
+            border: 1px solid #4080ff;
+            border-radius: 3px;
+            box-sizing: border-box;
+            color: #fff;
+            font-size: 14px;
+            padding: 0.875em;
+            text-shadow: none;
+            width: 100%;
+            font-weight: bold;
+            cursor: hand;
+            cursor: pointer;
+        }
+
+        .bbtn {
+            width: 100%;
+            max-width: 449px;
+        }
+
+        @media (max-width:768px) {
+            .fb-comments {
+                width: 90%;
+            }
+
+            #unmute {
+                display: none !important;
+            }
+
+            .mainctt.embed-container {
+                height: 710px !important;
+            }
+
+            #vidavideos {
+                width: 355px !important;
+                padding-top: 50px !important;
+            }
+
+        }
+
+        #vidavideos {
+            width: 590px;
+            height: 100%;
+        }
+    </style>
+    <link rel="stylesheet" href="https://catspraystop.com/css/style.css" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    
+    <meta name="description" content="Why do 78,200 cat owners rave about this video? Why does the cat industry hat it? This short video shows cat owners how to stop cat spraying for free. Developed by cat behaviorist and based on university studies. Click here to watch">
+    <meta name="viewport" content="width=device-width, user-scalable=no">
+    <script src="https://catspraystop.com//cbtb.clickbank.net/?vendor=stopspray&position=header"></script>
+
+
+    <script>
+        window.clickbank = {
+            vendor: "stopspray"
+        }
+    </script>
+
+</head>
+
+<body>
+<div class="background-container-overlay" id="campaignOverlay">
+    <a href="https://hop.clickbank.net/?affiliate=ombotaq&vendor=stopspray">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_desktop.png" class="modal-img-custom desktop-only" alt="Promo">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_mobile.png" class="modal-img-custom mobile-only" alt="Promo">
+    </a>
+</div>
+    <style>
+        #headline-mob {
+            position: absolute;
+            width: calc(100% - 30px);
+            max-width: 768px;
+            height: auto;
+            z-index: 1000;
+            top: 19px;
+            left: 50%;
+            transform: translate(-50%, 0);
+        }
+
+        #headline-img {
+            position: absolute;
+            width: calc(100% - 30px);
+            max-width: 670px;
+            height: auto;
+            z-index: 1000;
+            top: 41px;
+            left: 50%;
+            transform: translate(-50%, 0);
+        }
+
+        .headline-hidden {
+            display: none;
+        }
+
+        #headline-mob {
+            /* display:none; */
+        }
+
+        .video-player,
+        .cat {
+            margin-top: 180px !important;
+        }
+
+        /* .video-player, .cat {
+    margin-top: 80px !important;
+} */
+        .video-player.nosound {
+            margin-top: 0 !important;
+        }
+
+        #unmute {
+            /*     margin-top: 75px !important; */
+        }
+
+        @media (max-width:450px) {
+            #headline-mob {
+                width: 100%;
+                top: 10px;
+                left: 0;
+                transform: none;
+                display: block;
+            }
+
+            #headline-img {
+                display: none;
+            }
+
+            #unmute {
+                /*         margin-top: 125px !important; */
+            }
+
+            .video-player,
+            .cat {
+                margin-top: 107.5px !important;
+            }
+        }
+
+        @media (min-width:450px) and (max-width:1080px) {
+            #headline-img {
+                width: 100%;
+                top: 35px;
+            }
+
+            .video-player,
+            .cat {
+                margin-top: 120px !important;
+            }
+        }
+
+        @media (min-width:768px) {
+            #unmute {
+                margin-top: 70px !important;
+            }
+
+            .mainplayer_dkt {
+                /* margin-top: 0 !important; */
+                margin-top: 182px !important;
+            }
+
+            .video-player {
+                max-width: 600px !important;
+            }
+
+            div#mainplayer {
+                height: 348px !important;
+            }
+
+            div#fold {
+                margin-top: 120px;
+            }
+        }
+
+        #thumb {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            z-index: 999;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .video-player iframe {
+            width: 100%;
+            height: 100%;
+        }
+
+        .fctndkt {
+            height: 344px !important;
+            border: none;
+            width: 100%;
+            left: -25px;
+        }
+    </style>
+
+
+            <script>
+            // var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+            // if (isMobile) {
+            //   // Mobile
+            //   document.write('<scri'+'pt src="https://catspraystop.com/js/autoplay_mobile__new.js?v='+new Date().getTime()+'"></'+'script>');
+            // } else {
+            //   // Desktop
+            //   document.write('<scri'+'pt src="https://catspraystop.com/js/autoplay_desktop.js?v='+new Date().getTime()+'"></'+'script>');
+            // }
+        </script>
+
+    
+
+    <script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-83060545-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init', '1349450188470084'); 
+fbq('track', 'PageView');
+</script>
+<noscript>
+ <img height="1" width="1" 
+src="https://www.facebook.com/tr?id=1349450188470084&ev=PageView
+&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+<!--Cliknex tracking code for Cat Spray Stop // please insert at the end of the head tag-->
+<script src="https://serimon-track.azurewebsites.net/tracking/9c1ea7ff-9f81-4208-adc6-9554ed8f735d.js" async></script>
+<script>var _cnexTRACKINGKEY = "hKvflv4GTh";</script>    <center>
+
+        <script>
+            var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+
+            if (isMobile) {
+                document.write('<div style="padding:166.15384615384616% 0 0 0;position:relative;"><iframe frameborder="0" allowfullscreen src="https://scripts.converteai.net/1971c57f-770c-40cc-a54a-59dd40d75e65/players/65d368170fd92d000947a31c/embed.html" id="ifr_65d368170fd92d000947a31c" style="position:absolute;top:0;left:0;width:100%;height:100%;" referrerpolicy="origin"></iframe></div>');
+            } else {
+                document.write('<div style="padding:56.25% 0 0 0;position:relative;"><iframe frameborder="0" allowfullscreen src="https://scripts.converteai.net/1971c57f-770c-40cc-a54a-59dd40d75e65/players/65d4577573a79a0007c161a5/embed.html" id="ifr_65d4577573a79a0007c161a5" style="position:absolute;top:0;left:0;width:100%;height:100%;" referrerpolicy="origin"></iframe></div>');
+            }
+        </script>
+
+
+
+        <div id="fold"></div>
+        <div id='add-to-cart' style='display:none;'>
+            <h1 style="color:darkred">Only $37!</h1>
+            <a href="#"><img style="max-width:473px" src="https://catspraystop.com/images/bbutton.jpg" id="button" /></a>
+        </div>
+    </center>
+
+    <br />
+    <div class="fb-comments">
+        <div class="fb-comments-header">
+            <span>10 Comments</span>
+        </div>
+        <div class="fb-comments-wrapper">
+            <table class="fb-comments-comment">
+                <tr>
+                    <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/1.jpg" /></td>
+                    <td>
+                        <font class="fb-comments-comment-name">
+                            <name>Samantha Higgins</name> · <occupation>Lebanon, NH</occupation>
+                        </font>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-text">My cat has been spraying for over a year now. Can’t wait to put your TTS-Method to work!</td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-actions">
+                        <like>Like</like> · <reply>Reply</reply> · <likes>24</likes> · <date data-date-minus="2451"></date>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="fb-comments-wrapper">
+            <table class="fb-comments-comment">
+                <tr>
+                    <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/3.jpg" /></td>
+                    <td>
+                        <font class="fb-comments-comment-name">
+                            <name>Regina Willburth</name> · <occupation>Durango, CO</occupation>
+                        </font>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-text">Hi Susy I have a question: Does your method has anything to do with trigger sprays? I tried using those already but they did nothing for Bella.</td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-actions">
+                        <like>Like</like> · <reply>Reply</reply> · <likes>18</likes> · <date data-date-minus="12555"></date>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="fb-comments-reply-wrapper">
+            <table class="fb-comments-comment">
+                <tr>
+                    <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/susan.jpg" /></td>
+                    <td>
+                        <font class="fb-comments-comment-name">
+                            <name>Susan Westinghouse</name> · <occupation>CatSprayStop.com</occupation>
+                        </font>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-text">Hi Regina, thank you for your question. The short answer is no. The techniques I share in my guide make use of your cat’s most highly developed senses, taste, touch and smell. I have found trigger sprays don’t always work so I have not included them in my tips.</td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-actions">
+                        <like>Like</like> · <reply>Reply</reply> · <likes>13</likes> · <date data-date-minus="12400"></date>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="fb-comments-wrapper">
+            <table class="fb-comments-comment">
+                <tr>
+                    <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/2.png" /></td>
+                    <td>
+                        <font class="fb-comments-comment-name">
+                            <name>Mirella Cruz</name> · <occupation>St. Augustine, FL</occupation>
+                        </font>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-text">This method really works! I tried it on my cat Gizmo and after just 48 hours he really started to use his litterbox. I’m amazed!</td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-actions">
+                        <like>Like</like> · <reply>Reply</reply> · <likes>15</likes> · <date data-date-minus="14754"></date>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="fb-comments-wrapper">
+            <table class="fb-comments-comment">
+                <tr>
+                    <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/5.jpg" /></td>
+                    <td>
+                        <font class="fb-comments-comment-name">
+                            <name>Judy Lee</name> · <occupation>Port Angeles, WA</occupation>
+                        </font>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-text">I'm truly impressed with how much information you share in your video. And all for free! I can feel that you truly care about cat ladies like myself, and that's hard to find these days. I have recommended your site to several of my friends already.</td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-actions">
+                        <like>Like</like> · <reply>Reply</reply> · <likes>23</likes> · <date data-date-minus="17458"></date>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="fb-comments-wrapper">
+            <table class="fb-comments-comment">
+                <tr>
+                    <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/4.jpg" /></td>
+                    <td>
+                        <font class="fb-comments-comment-name">
+                            <name>Chloe Jackson</name> · <occupation>New York, NY</occupation>
+                        </font>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-text">Susy, I own a F2 Savannah cat. Is your advice still valid?</td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-actions">
+                        <like>Like</like> · <reply>Reply</reply> · <likes>14</likes> · <date data-date-minus="24751"></date>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="fb-comments-reply-wrapper">
+            <table class="fb-comments-comment">
+                <tr>
+                    <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/susan.jpg" /></td>
+                    <td>
+                        <font class="fb-comments-comment-name">
+                            <name>Susan Westinghouse</name> · <occupation>CatSprayStop.com</occupation>
+                        </font>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-text">Chloe, I made sure my method can be used with any cat, even such wild ones like yours. Please note that I give a 60-days guarantee on my information so you risk nothing by trying it out.</td>
+                </tr>
+                <tr>
+                    <td class="fb-comments-comment-actions">
+                        <like>Like</like> · <reply>Reply</reply> · <likes>19</likes> · <date data-date-minus="21004"></date>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <center><a href="#"><img class="bbtn" src="https://catspraystop.com//catspraystop.com/images/Add to Cart Button.png" style="display: inline;"></a><br><br></center>
+        <button class="fb-comments-loadmore" onclick="javascript:loadMore();">Load 5 more comments</button>
+        <div style="display:none" id="more">
+            <div class="fb-comments-wrapper">
+                <table class="fb-comments-comment">
+                    <tr>
+                        <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/6.jpg" /></td>
+                        <td>
+                            <font class="fb-comments-comment-name">
+                                <name>Claire Alan</name> · <occupation>Paris, France</occupation>
+                            </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-text">Hi Susy, I'm French. Do you have your guide in French?</td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-actions">
+                            <like>Like</like> · <reply>Reply</reply> · <likes>12</likes> · <date data-date-minus="29841"></date>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="fb-comments-reply-wrapper">
+                <table class="fb-comments-comment">
+                    <tr>
+                        <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/susan.jpg" /></td>
+                        <td>
+                            <font class="fb-comments-comment-name">
+                                <name>Susan Westinghouse</name> · <occupation>CatSprayStop.com</occupation>
+                            </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-text">Salut Claire, right now I am only offering this guide in English. But if enough people ask me for it I will have it translated in other languages like Spanish, French, Portuguese and German.</td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-actions">
+                            <like>Like</like> · <reply>Reply</reply> · <likes>21</likes> · <date data-date-minus="28745"></date>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="fb-comments-reply-wrapper">
+                <table class="fb-comments-comment">
+                    <tr>
+                        <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/6.jpg" /></td>
+                        <td>
+                            <font class="fb-comments-comment-name">
+                                <name>Claire Allan</name> · <occupation>Paris, France</occupation>
+                            </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-text">Merci, Susy!</td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-actions">
+                            <like>Like</like> · <reply>Reply</reply> · <likes>11</likes> · <date data-date-minus="27895"></date>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="fb-comments-wrapper">
+                <table class="fb-comments-comment">
+                    <tr>
+                        <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//0.gravatar.com/avatar/6948bd9114a7452104d30dd05072e7cf?s=48&d=monsterid&r=r" /></td>
+                        <td>
+                            <font class="fb-comments-comment-name">
+                                <name>Audrey Ryan</name> · <occupation>San Francisco, CA</occupation>
+                            </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-text">I just went through your TTS-Method and I have to say, it worked surprisingly well. Yes, it took a bit to get used to the new food placement but it’s a real shortcut. It was almost as though I’d have spoker to Tiger directly, his spraying went from 3x day down to 1-2 x week. That’s 2 months after I completed the process.</td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-actions">
+                            <like>Like</like> · <reply>Reply</reply> · <likes>15</likes> · <date data-date-minus="31547"></date>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="fb-comments-wrapper">
+                <table class="fb-comments-comment">
+                    <tr>
+                        <td rowspan="3" class="fb-comments-comment-img"><img src="https://pbs.twimg.com/profile_images/3109368290/d5fdbff8f88d2e619eacbce5db65b1de_normal.jpeg" /></td>
+                        <td>
+                            <font class="fb-comments-comment-name">
+                                <name>Richard Conner</name> · <occupation>Chicago, IL</occupation>
+                            </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-text">It seems I'm the only man watching this video, lol! Can’t wait to see if it will turn me into a cat whisperer.</td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-actions">
+                            <like>Like</like> · <reply>Reply</reply> · <likes>27</likes> · <date data-date-minus="34789"></date>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="fb-comments-wrapper">
+                <table class="fb-comments-comment">
+                    <tr>
+                        <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//2.gravatar.com/avatar/b9552408e792bed3f41e1d9933b1ea6e?s=48&r=g" /></td>
+                        <td>
+                            <font class="fb-comments-comment-name">
+                                <name>Kaylee Nicholas</name> · <occupation>Traverse City, MI</occupation>
+                            </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-text">Hey there, just discovered your site and this really sounds different. Just wanted to say thanks for sharing :)</td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-actions">
+                            <like>Like</like> · <reply>Reply</reply> · <likes>11</likes> · <date data-date-minus="35984"></date>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="fb-comments-wrapper">
+                <table class="fb-comments-comment">
+                    <tr>
+                        <td rowspan="3" class="fb-comments-comment-img"><img src="https://catspraystop.com//www.catspraystop.com/images/fb/7.jpg" /></td>
+                        <td>
+                            <font class="fb-comments-comment-name">
+                                <name>Genesis Hudson</name> · <occupation>Carlisle, PE</occupation>
+                            </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-text">For everyone who's still thinking about getting Susy's guide I want to advise you to go ahead. I wasn't sure myself but now I'm so thankful I invested in this program. It made a huge difference in the behavior of our tomcat, and yes, we are no longer relying on Feliway.</td>
+                    </tr>
+                    <tr>
+                        <td class="fb-comments-comment-actions">
+                            <like>Like</like> · <reply>Reply</reply> · <likes>12</likes> · <date data-date-minus="40157"></date>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <center><a href="#"><img class="bbtn" src="https://catspraystop.com//catspraystop.com/images/Add to Cart Button.png" style="display: inline;"></a><br><br></center>
+        </div>
+    </div>
+    <script>
+        function loadMore() {
+            $("#more").show();
+            $(".fb-comments-loadmore").hide().remove();
+        }
+        $(document).ready(function() {
+            $("date").each(function() {
+                if ($(this).attr("data-date-minus")) {
+                    $(this).html(dateMinus($(this).attr("data-date-minus")));
+                }
+            });
+        });
+
+        function dateMinus(what) {
+            var today = Date.now();
+            var nw = today - what * 10000;
+            var newd = new Date();
+            newd.setTime(nw);
+
+            var mthName = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+            var mthNm = mthName[newd.getMonth()];
+
+            return mthNm + " " + newd.getDate() + ", " + newd.getFullYear() + " " + newd.getHours() + ":" + round(newd.getMinutes());
+        }
+
+        function round(what) {
+            if (what < 10) {
+                return "0" + what;
+            } else {
+                return what;
+            }
+        }
+    </script>
+
+    <footer>
+    <div class="footer-container">
+        <center><span><a href="#" style="margin: 0 12px; color: #ffffff; font-size:0.85em">Get Started</a></span>
+            <span><a href="#" target="_blank" style="margin: 0 12px; color: #ffffff; font-size:0.85em">Privacy</a></span>
+            <span><a href="#" target="_blank" style="margin: 0 12px; color: #ffffff; font-size:0.85em">Terms</a></span>
+            <span><a href="#" target="_blank" style="margin: 0 12px; color: #ffffff; font-size:0.85em">Scientific References</a></span>
+            <span><a href="#" target="_blank" style="margin: 0 12px; color: #ffffff; font-size:0.85em">Contact Us</a></span>
+            <span><a href="#" target="_blank" style="margin: 0 12px; color: #ffffff; font-size:0.85em">Disclaimer</a></span>
+            <span><a href="#" target="_blank" style="margin: 0 12px; color: #ffffff; font-size:0.85em">Affiliates</a></span></center>
+    </div>
+    <div class="footer-container">
+        <center>© 2026 All Rights Reserved. CatSprayStop.com</center>
+    </div>
+    <div class="footer-container">
+        <center><font style="color:#999;font-size:0.85em">ClickBank is the retailer of this product. CLICKBANK® is a registered trademark of Click Sales, Inc., a Delaware corporation located at 1444 S. Entertainment Ave., Suite 410 Boise, ID 83709, USA and used by permission. ClickBank's role as retailer does not constitute an endorsement, approval or review of this product or any claim, statement or opinion used in promotion of this product.</font></center>
+    </div>
+</footer>    <div id="child" style="display:none;position:fixed;bottom:0;width:100%;height:100%;padding:0;background:white;z-index:10000">
+        <h1 style="color:black;width:100%;position:absolute;bottom:350px;text-align:center">STOP! Do you want to abandon me?</h1>
+        <img src="https://catspraystop.com/images/AlleyCats13.jpg" style="position:absolute;bottom:0;left:50%;margin-left:-200px" />
+    </div>
+
+
+
+
+    <script src="https://catspraystop.com/js/script.js"></script>
+    <!-- <script src="https://catspraystop.com//melhorconversao.com.br/vimeo-player/scriptv2.js"></script> -->
+
+
+    <script>
+        // versao anterior a 20210302 
+        // initializeVimeo(489762370, 640, 360, 'en')
+
+        //initializeVimeo(518797016, 640, 360, 'en')  
+
+
+        // var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+        // if (isMobile) {
+        //   // Mobile
+        //   document.write('<scri'+'pt>initializeVimeo(601774934, 360, 465, "en");</'+'script>');
+        // } else {
+        //   // Desktop
+        //   document.write('<scri'+'pt>initializeVimeo(300513806, 640, 360, "en");</'+'script>');
+        // }
+    </script>
+
+
+    <!-- <script src="https://catspraystop.com/js/index_en_desktop.js?v=1"></script>  -->
+
+    <script>
+        // initializeVimeo(300513806, 640, 360, "en");
+        $(document).bind("DOMNodeRemoved", function(e) {
+            if (e.target.id == "unmute") {
+                $("#headline-img").removeClass("headline-hidden");
+                $(".video-player").removeClass("nosound");
+            }
+        });
+    </script>
+    <script>
+        function aspectRatio() {
+            $(".video-player").css("height", parseInt($(".video-player").width() * aspRatio));
+            $(".cat").outerHeight($(".video-player").outerHeight());
+            $(".cat-left").css("right", ($(window).outerWidth() - $(".video-player").offset().left));
+            $(".cat-right").css("left", ($(window).outerWidth() - $(".video-player").offset().left));
+        }
+
+        setTimeout(function() {
+            $("#add-to-cart").show();
+        }, 120000);
+
+        /*if (getCookie("returningVisitor") == "yes") {
+            $("#add-to-cart").show();
+        }*/
+
+        var today = new Date();
+        today.setDate(today.getFullYear() + 1);
+        setCookie("returningVisitor", "yes", today);
+    </script>
+            <script>
+            var F = function() {};
+            var offerUrl = 'letter_en.php';
+            var url;
+
+            var handler = function(e) {
+                timeout = setTimeout(function() {
+                    location.assign(offerUrl);
+                }, 300);
+                $("#child").show();
+                window.onbeforeunload = F;
+
+                var text = '*********************************************\n' +
+                    'STOP! Don\'t you want me to fix your spraying problem?\n' +
+                    'Click on the *cancel* or *stay on page* to claim your 82% discount now!\n' +
+                    '**********************************************';
+                return text;
+            };
+
+            window.onbeforeunload = handler;
+
+            $("a").on("click", function() {
+                window.onbeforeunload = F;
+            });
+            $("form").on("submit", function() {
+                window.onbeforeunload = F;
+            });
+        </script>
+        <script>
+        $("#buybutton").click(function() {
+            ga('send', {
+                hitType: 'event',
+                eventCategory: 'button',
+                eventAction: 'click',
+                eventLabel: 'BuyCSS'
+            });
+        });
+    </script>
+
+    <!-- Facebook Pixel Code -->
+    <script>
+        ! function(f, b, e, v, n, t, s) {
+            if (f.fbq) return;
+            n = f.fbq = function() {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n;
+            n.push = n;
+            n.loaded = !0;
+            n.version = '2.0';
+            n.queue = [];
+            t = b.createElement(e);
+            t.async = !0;
+            t.src = v;
+            s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '573791619926064');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=573791619926064&ev=PageView&noscript=1" /></noscript>
+    <!-- End Facebook Pixel Code -->
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+    <script>
+        // ID do teste (comum para todas as variantes)
+        var testId = '11'; // Substitua pelo ID real do teste
+        var variant = 'B'; // Substitua por 'b' para a versão B
+
+        // Atualizar links com `test_id` e `variant`
+        document.querySelectorAll('a').forEach(link => {
+            const url = new URL(link.href, window.location.origin);
+            url.searchParams.set('test_id', testId);
+            url.searchParams.set('variant', variant);
+            link.href = url.toString();
+        });
+
+        // Registrar visualização
+        fetch('inc/register_view.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded'
+                },
+                body: `test_id=${testId}&variant=${variant}`,
+            })
+            .then(response => response.json())
+            .then(data => console.log('View registered:', data))
+            .catch(error => console.error('Fetch error:', error));
+
+        // Registrar cliques apenas nos links que contêm "pay.clickbank.net"
+        document.addEventListener('click', function(e) {
+            const link = e.target.closest('a'); // Captura o link clicado
+
+            // Verifica se o link existe e contém "pay.clickbank.net" na URL
+            if (link && link.href.includes('pay.clickbank.net')) {
+                e.preventDefault(); // Previne redirecionamento imediato
+                Cookies.set('variant', variant, {
+                    expires: 24
+                }); // 1 hora
+                Cookies.set('test_id', testId, {
+                    expires: 24
+                }); // 1 hora
+
+                // Registrar clique
+                fetch('inc/register_click.php', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/x-www-form-urlencoded'
+                        },
+                        body: `test_id=${testId}&variant=${variant}`,
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.success) {
+                            console.log('Click registered for:', variant);
+                        } else {
+                            console.error('Error registering click:', data.message);
+                        }
+                        // Redirecionar após o registro
+                        window.location.href = link.href;
+                    })
+                    .catch(error => {
+                        console.error('Fetch error:', error);
+                        // Redirecionar mesmo em caso de erro
+                        window.location.href = link.href;
+                    });
+            }
+        });
+    </script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"852567499e9a48a282deb7a2af33ca6c","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+</html>
